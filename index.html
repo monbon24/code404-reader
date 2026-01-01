@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Integration: Code 404 — Arc 1: The Tutorial</title>
+    <meta name="description" content="Read Integration: Code 404, a LitRPG novel. Arc 1: The Tutorial - Chapters 1-6. When the sky cracked open, the Tutorial began.">
+    <meta name="author" content="[Author]">
+    <meta name="theme-color" content="#0a0a0f">
+    
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="book">
+    <meta property="og:title" content="Integration: Code 404 — A LitRPG Novel">
+    <meta property="og:description" content="Monica Galloway was a stay-at-home mom when reality shattered. Now she's fighting to keep her family alive in a world that's been turned into someone else's video game.">
+    <meta property="og:image" content="cover.png">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Reading Progress Bar -->
+    <div id="reading-progress"></div>
+
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loading-content">
+            <div class="loading-icon">⬡</div>
+            <h1>Integration</h1>
+            <p>Code 404</p>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main App -->
+    <div id="app" class="hidden">
+        <!-- Sidebar -->
+        <aside id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <h2>Integration</h2>
+                <span class="subtitle">Code 404</span>
+            </div>
+            
+            <nav class="chapter-nav">
+                <div class="arc-section">
+                    <h3 class="arc-title">Arc 1: The Tutorial</h3>
+                    <ul id="arc1-chapters"></ul>
+                </div>
+            </nav>
+            
+            <div class="sidebar-footer">
+                <div class="stats">
+                    <span id="total-words">~29K</span> words
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main id="content">
+            <!-- Top Bar -->
+            <header class="top-bar">
+                <button id="menu-toggle" class="menu-btn" title="Open Menu">☰</button>
+                <div class="chapter-info">
+                    <span id="current-chapter-title">Select a Chapter</span>
+                </div>
+                <div class="reading-controls">
+                    <button id="font-decrease" class="control-btn" title="Decrease Font Size">A-</button>
+                    <button id="font-increase" class="control-btn" title="Increase Font Size">A+</button>
+                </div>
+            </header>
+
+            <!-- Reading Area -->
+            <article id="reading-area">
+                <div class="welcome-screen">
+                    <div class="book-cover">
+                        <div class="cover-art">
+                            <img src="cover.png" alt="Integration: Code 404 Book Cover" class="cover-image" onerror="this.style.display='none'; this.parentElement.classList.add('no-image');">
+                            <div class="cover-glow"></div>
+                            <div class="cover-overlay">
+                                <div class="cover-title">
+                                    <h1>INTEGRATION</h1>
+                                    <h2>CODE 404</h2>
+                                </div>
+                                <div class="cover-subtitle">A LitRPG Novel</div>
+                                <div class="cover-arc">Arc 1: The Tutorial</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="book-info">
+                        <p class="description">
+                            Monica Galloway was a stay-at-home mom with two kids and a husband stuck in traffic 
+                            when reality shattered. Now she's a PRFKEA—whatever that means—fighting to 
+                            keep her family alive in a world that's been turned into someone else's video game.
+                        </p>
+                        <div class="meta-info">
+                            <div class="meta-item">
+                                <span class="meta-label">Chapters</span>
+                                <span class="meta-value">6</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Words</span>
+                                <span class="meta-value" id="welcome-word-count">~29K</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Arc</span>
+                                <span class="meta-value">1</span>
+                            </div>
+                        </div>
+                        <button id="start-reading" class="start-btn">Begin Reading →</button>
+                    </div>
+                </div>
+                
+                <div id="chapter-content" class="chapter-content hidden"></div>
+            </article>
+
+            <!-- Bottom Navigation -->
+            <nav id="chapter-nav" class="bottom-nav hidden">
+                <button id="prev-chapter" class="nav-btn" disabled>← Previous</button>
+                <span id="chapter-progress">Chapter 1 of 6</span>
+                <button id="next-chapter" class="nav-btn">Next →</button>
+            </nav>
+        </main>
+    </div>
+
+    <!-- Overlay for mobile sidebar -->
+    <div id="sidebar-overlay" class="sidebar-overlay"></div>
+
+    <script src="book.js"></script>
+</body>
+</html>
